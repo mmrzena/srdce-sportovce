@@ -168,8 +168,16 @@ export default function AboutPage() {
                   </p>
                   <p>
                     Vyšetření probíhají na kardiologické ambulanci{' '}
-                    <strong>MEDICUS SERVICES s.r.o.</strong> v Brandýse nad Labem, která disponuje
-                    moderním vybavením a týmem zkušených odborníků.
+                    <a
+                      href="https://kardiologiebrandys.cz/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-brand-teal hover:text-brand-aqua transition underline"
+                    >
+                      MEDICUS SERVICES s.r.o.
+                    </a>{' '}
+                    v Brandýse nad Labem, která disponuje moderním vybavením a týmem zkušených
+                    odborníků.
                   </p>
                 </div>
               </div>
@@ -245,7 +253,14 @@ export default function AboutPage() {
                 <div className="space-y-4">
                   <h3 className="font-semibold text-brand-navy">Adresa</h3>
                   <p className="text-brand-slate">
-                    MEDICUS SERVICES s.r.o.
+                    <a
+                      href="https://kardiologiebrandys.cz/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-brand-teal hover:text-brand-aqua transition underline"
+                    >
+                      MEDICUS SERVICES s.r.o.
+                    </a>
                     <br />
                     Nádražní 1317/5
                     <br />

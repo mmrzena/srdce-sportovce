@@ -136,7 +136,16 @@ export default function ContactPage() {
                       Adresa
                     </h3>
                     <div className="text-sm text-brand-slate">
-                      <p className="font-semibold text-brand-navy">MEDICUS SERVICES s.r.o.</p>
+                      <p>
+                        <a
+                          href="https://kardiologiebrandys.cz/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-semibold text-brand-teal hover:text-brand-aqua transition underline"
+                        >
+                          MEDICUS SERVICES s.r.o.
+                        </a>
+                      </p>
                       <p>Nádražní 1317/5</p>
                       <p>250 01 Brandýs nad Labem</p>
                     </div>

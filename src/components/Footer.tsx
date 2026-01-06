@@ -64,8 +64,16 @@ export default function Footer() {
               <div className="space-y-3 text-sm text-gray-300">
                 <p className="text-white font-medium">Čtvrtek od 15:30</p>
                 <p className="text-gray-400 text-sm leading-relaxed">
-                  Vyšetření probíhají na kardiologické ambulanci MEDICUS SERVICES s.r.o. v Brandýse
-                  nad Labem.
+                  Vyšetření probíhají na kardiologické ambulanci{' '}
+                  <a
+                    href="https://kardiologiebrandys.cz/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-brand-teal hover:text-brand-aqua transition underline"
+                  >
+                    MEDICUS SERVICES s.r.o.
+                  </a>{' '}
+                  v Brandýse nad Labem.
                 </p>
                 <p className="text-gray-400 text-sm leading-relaxed">
                   Pro větší sportovní kluby jsou možné i výjezdy přímo na místo.
