@@ -98,6 +98,75 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Examination Schedule Banner */}
+      <section className="py-12 bg-gradient-to-r from-brand-blue to-brand-blue-dark">
+        <div className="container mx-auto px-4">
+          <div className="max-w-5xl mx-auto">
+            <div className="grid gap-6 md:grid-cols-2">
+              {/* Clinic Hours */}
+              <div className="rounded-3xl border border-white/20 bg-white/10 backdrop-blur-sm p-8 text-white">
+                <div className="flex items-start gap-4">
+                  <div className="flex-shrink-0">
+                    <div className="w-12 h-12 rounded-xl bg-brand-teal flex items-center justify-center">
+                      <svg
+                        className="w-6 h-6 text-white"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-2">Ordinační hodiny</h3>
+                    <p className="text-white/90 leading-relaxed">
+                      Sportovcům se v naší ambulanci v Brandýse nad Labem věnujeme{' '}
+                      <strong>každý čtvrtek od 15:30</strong>.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Mobile Service */}
+              <div className="rounded-3xl border border-white/20 bg-white/10 backdrop-blur-sm p-8 text-white">
+                <div className="flex items-start gap-4">
+                  <div className="flex-shrink-0">
+                    <div className="w-12 h-12 rounded-xl bg-brand-aqua flex items-center justify-center">
+                      <svg
+                        className="w-6 h-6 text-white"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-2">Výjezdy ke klubům</h3>
+                    <p className="text-white/90 leading-relaxed">
+                      U skupin <strong>nad 15 lidí</strong> jsme schopni dorazit se vším potřebným
+                      vybavením a vyšetřit celý klub najednou.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Why Athletes Section */}
       <section className="py-16 bg-brand-gray/30">
         <div className="container mx-auto px-4">

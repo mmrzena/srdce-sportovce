@@ -51,7 +51,7 @@ export default function AboutPage() {
                     preventivním vyšetřením.
                   </p>
                   <p>
-                    Naším cílem je poskytnout sportov cům možnost ujistit se, že jejich srdce je
+                    Naším cílem je poskytnout sportovcům možnost ujistit se, že jejich srdce je
                     zdravé a připravené na sportovní výkony, a v případě nálezu zajistit odbornou péči
                     a doporučení.
                   </p>
@@ -152,17 +152,17 @@ export default function AboutPage() {
                     <p className="text-xs uppercase tracking-[0.4em] text-brand-aqua/80 mb-2">
                       Zakladatel
                     </p>
-                    <h3 className="text-2xl font-semibold mb-2">MUDr. Jiří Krupička</h3>
+                    <h3 className="text-2xl font-semibold mb-2">MUDr. Jiří Krupička, Ph.D.</h3>
                     <p className="text-sm text-white/80">Kardiolog</p>
                   </div>
                 </div>
                 <div className="space-y-4 text-brand-slate leading-relaxed">
                   <p>
-                    Program Srdce sportovce založil <strong>MUDr. Jiří Krupička</strong>, uznávaný
+                    Program Srdce sportovce založil <strong>MUDr. Jiří Krupička, Ph.D.</strong>, uznávaný
                     kardiolog s více než <strong>30 lety praxe</strong> v oboru kardiologie.
                   </p>
                   <p>
-                    MUDr. Krupička se dlouhodobě věnuje preventivní kardiologii a screeningovým
+                    MUDr. Krupička, Ph.D. se dlouhodobě věnuje preventivní kardiologii a screeningovým
                     vyšetřením sportovců. Jeho zkušenosti zahrnují práci s profesionálními sportovci i
                     amatéry napříč různými disciplínami.
                   </p>
@@ -270,13 +270,17 @@ export default function AboutPage() {
                 <div className="space-y-4">
                   <h3 className="font-semibold text-brand-navy">Ordinační hodiny pro sportovce</h3>
                   <p className="text-brand-slate">
-                    <strong>Čtvrtek od 15:30</strong>
+                    <strong>Každý čtvrtek od 15:30</strong>
                     <br />
                     Objednání nutné předem
                   </p>
-                  <p className="text-sm text-brand-slate">
-                    Pro sportovní kluby nabízíme možnost výjezdů přímo na místo.
-                  </p>
+                  <div className="pt-3 border-t border-brand-gray/50">
+                    <p className="font-semibold text-brand-navy mb-1">Výjezdy ke klubům (15+ lidí)</p>
+                    <p className="text-sm text-brand-slate">
+                      U skupin nad 15 lidí přijedeme se vším potřebným vybavením a vyšetříme celý
+                      klub najednou přímo na místě.
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>

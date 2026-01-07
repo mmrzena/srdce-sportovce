@@ -77,6 +77,7 @@ export default function ContactPage() {
                     <div className="space-y-2 text-sm">
                       <div>
                         <p className="text-brand-slate mb-1">Koordinátor</p>
+                        <p className="text-brand-navy font-medium text-sm">Karolína Mrzenová</p>
                         <a
                           href="tel:+420702195166"
                           className="text-brand-navy font-semibold hover:text-brand-teal transition"
@@ -151,7 +152,7 @@ export default function ContactPage() {
                     </div>
                   </div>
 
-                  <div className="rounded-2xl border border-brand-gray bg-white p-6 shadow-lg">
+                  <div className="rounded-2xl border-2 border-brand-teal/30 bg-gradient-to-br from-brand-teal/5 to-brand-aqua/5 p-6 shadow-lg">
                     <h3 className="font-semibold text-brand-navy mb-3 flex items-center gap-2">
                       <svg
                         className="w-5 h-5 text-brand-teal"
@@ -168,9 +169,19 @@ export default function ContactPage() {
                       </svg>
                       Vyšetření sportovců
                     </h3>
-                    <div className="text-sm text-brand-slate">
-                      <p className="font-semibold text-brand-navy">Čtvrtek od 15:30</p>
-                      <p className="mt-2">Objednání nutné předem</p>
+                    <div className="text-sm text-brand-slate space-y-2">
+                      <p>
+                        <span className="font-semibold text-brand-navy">Každý čtvrtek od 15:30</span>
+                        <br />
+                        <span className="text-xs">Objednání nutné předem</span>
+                      </p>
+                      <div className="pt-2 border-t border-brand-gray/50">
+                        <p className="font-semibold text-brand-navy mb-1">Výjezdy ke klubům</p>
+                        <p className="text-xs">
+                          Pro skupiny 15+ lidí přijedeme s vybavením přímo k vám a vyšetříme celý
+                          klub najednou.
+                        </p>
+                      </div>
                     </div>
                   </div>
                 </div>

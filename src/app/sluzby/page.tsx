@@ -13,7 +13,7 @@ const faqs = [
   {
     question: 'Kolik stojí vyšetření?',
     answer:
-      'Cena základního screeningu (EKG + echokardiografie) je 2 500 Kč. Komplexní vyšetření včetně zátěžového testu stojí 3 500 Kč. Pro sportovní kluby nabízíme zvýhodněné balíčky.',
+      'Základní EKG vyšetření s popisem a dotazníkem stojí 300 Kč. Standardní vyšetření (dotazník + echokardiografie + EKG) je za 1 200 Kč. Kompletní vyšetření včetně ergometrie stojí 2 000 Kč. Pro sportovní kluby nabízíme zvýhodněné balíčky.',
   },
   {
     question: 'Hradí vyšetření pojišťovna?',
@@ -43,7 +43,7 @@ const faqs = [
   {
     question: 'Provádíte také výjezdy ke sportovním klubům?',
     answer:
-      'Ano, pro větší sportovní kluby a týmy nabízíme možnost výjezdu přímo na místo. Kontaktujte nás pro bližší informace a cenovou nabídku.',
+      'Ano, u skupin nad 15 lidí jsme schopni dorazit se vším potřebným vybavením a vyšetřit celý klub najednou přímo na místě. Kontaktujte nás pro bližší informace a cenovou nabídku.',
   },
   {
     question: 'Co když se při vyšetření najde problém?',
@@ -108,22 +108,183 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      {/* Questionnaire Download Section */}
+      <section className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <div className="rounded-3xl border-2 border-brand-teal/20 bg-gradient-to-br from-brand-teal/5 to-brand-aqua/5 p-8 md:p-10 shadow-xl">
+              <div className="flex flex-col md:flex-row gap-6 items-start md:items-center">
+                <div className="flex-shrink-0">
+                  <div className="w-16 h-16 rounded-2xl bg-brand-teal/10 flex items-center justify-center">
+                    <svg
+                      className="w-8 h-8 text-brand-teal"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div className="flex-grow">
+                  <h3 className="text-2xl font-semibold text-brand-navy mb-2">
+                    Dotazník před vyšetřením
+                  </h3>
+                  <p className="text-brand-slate leading-relaxed mb-4">
+                    Stáhněte si dotazník zaměřený na předchozí kardiologické obtíže a rodinnou
+                    anamnézu. Vyplněný dotazník si přineste na vyšetření.
+                  </p>
+                  <a
+                    href="/Dotaznik_Srdce-Sportovce.pdf"
+                    download
+                    className="inline-flex items-center gap-2 rounded-full bg-brand-teal px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-teal/30 transition hover:bg-brand-teal/90"
+                  >
+                    <svg
+                      className="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                      />
+                    </svg>
+                    Stáhnout dotazník (PDF)
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Schedule & Mobile Service Banner */}
+      <section className="py-12 bg-gradient-to-r from-brand-blue to-brand-blue-dark">
+        <div className="container mx-auto px-4">
+          <div className="max-w-5xl mx-auto">
+            <div className="text-center mb-8">
+              <h2 className="text-2xl md:text-3xl font-semibold text-white mb-2">
+                Jak se objednat?
+              </h2>
+              <p className="text-white/90">Nabízíme pravidelné ordinační hodiny i mobilní výjezdy</p>
+            </div>
+            <div className="grid gap-6 md:grid-cols-2">
+              {/* Clinic Hours */}
+              <div className="rounded-3xl border border-white/20 bg-white/10 backdrop-blur-sm p-8 text-white">
+                <div className="flex items-start gap-4">
+                  <div className="flex-shrink-0">
+                    <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center">
+                      <svg
+                        className="w-6 h-6 text-white"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-3">V naší ambulanci</h3>
+                    <p className="text-white/90 leading-relaxed mb-3">
+                      <strong>Každý čtvrtek od 15:30</strong>
+                      <br />
+                      Brandýs nad Labem
+                    </p>
+                    <div className="space-y-1">
+                      <p className="text-sm text-white/80">Koordinátor: Karolína Mrzenová</p>
+                      <a
+                        href="tel:+420702195166"
+                        className="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-white/80 transition"
+                      >
+                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                        </svg>
+                        +420 702 195 166
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Mobile Service */}
+              <div className="rounded-3xl border-2 border-white/30 bg-white/15 backdrop-blur-sm p-8 text-white shadow-xl">
+                <div className="flex items-start gap-4">
+                  <div className="flex-shrink-0">
+                    <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center">
+                      <svg
+                        className="w-6 h-6 text-white"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-3">
+                      Výjezdy ke klubům
+                      <span className="ml-2 inline-block rounded-full bg-white/20 px-3 py-1 text-xs font-semibold">
+                        15+ lidí
+                      </span>
+                    </h3>
+                    <p className="text-white/90 leading-relaxed mb-3">
+                      Přijedeme se vším potřebným vybavením a vyšetříme celý klub najednou přímo u
+                      vás.
+                    </p>
+                    <a
+                      href="/kontakt"
+                      className="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-white/80 transition"
+                    >
+                      Domluvit výjezd →
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Pricing Section */}
       <section className="py-16 bg-brand-gray/30">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
               <p className="text-xs uppercase tracking-[0.4em] text-brand-teal mb-3">Ceník</p>
-              <h2 className="text-3xl font-semibold text-brand-navy">Přehled cen</h2>
+              <h2 className="text-3xl font-semibold text-brand-navy mb-4">
+                Vyšetření sportovců
+              </h2>
+              <p className="text-brand-slate">Program prevence náhlé smrti a sledování výkonu</p>
             </div>
-            <div className="grid gap-6 md:grid-cols-2">
+            <div className="grid gap-6 md:grid-cols-3">
+              {/* EKG Basic */}
               <div className="rounded-3xl border border-brand-gray bg-white p-8 shadow-lg">
-                <h3 className="text-xl font-semibold text-brand-navy mb-2">Základní screening</h3>
+                <h3 className="text-xl font-semibold text-brand-navy mb-2">EKG Základní</h3>
                 <p className="text-sm text-brand-slate mb-6">
-                  EKG screening + Echokardiografie
+                  EKG + popis + dotazník
                 </p>
                 <div className="flex items-baseline gap-2 mb-6">
-                  <span className="text-4xl font-bold text-brand-teal">2 500</span>
+                  <span className="text-4xl font-bold text-brand-teal">300</span>
                   <span className="text-brand-slate">Kč</span>
                 </div>
                 <ul className="space-y-2 text-sm text-brand-slate">
@@ -139,7 +300,7 @@ export default function ServicesPage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    Anamnéza a konzultace
+                    Dotazník
                   </li>
                   <li className="flex items-start gap-2">
                     <svg
@@ -167,37 +328,19 @@ export default function ServicesPage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    Echokardiografické vyšetření
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <svg
-                      className="w-5 h-5 text-brand-teal flex-shrink-0"
-                      fill="currentColor"
-                      viewBox="0 0 20 20"
-                    >
-                      <path
-                        fillRule="evenodd"
-                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                        clipRule="evenodd"
-                      />
-                    </svg>
-                    Písemný záznam a doporučení
+                    Popis a vyhodnocení
                   </li>
                 </ul>
               </div>
 
-              <div className="rounded-3xl border-2 border-brand-teal bg-gradient-to-br from-brand-teal/5 to-brand-aqua/5 p-8 shadow-xl relative">
-                <div className="absolute -top-3 right-8">
-                  <span className="inline-block rounded-full bg-brand-teal px-4 py-1 text-xs font-semibold text-white">
-                    Doporučeno
-                  </span>
-                </div>
-                <h3 className="text-xl font-semibold text-brand-navy mb-2">Komplexní vyšetření</h3>
+              {/* Standard */}
+              <div className="rounded-3xl border border-brand-gray bg-white p-8 shadow-lg">
+                <h3 className="text-xl font-semibold text-brand-navy mb-2">Standardní vyšetření</h3>
                 <p className="text-sm text-brand-slate mb-6">
-                  Základní screening + Zátěžový test
+                  Dotazník + Echokardiografie + EKG
                 </p>
                 <div className="flex items-baseline gap-2 mb-6">
-                  <span className="text-4xl font-bold text-brand-teal">3 500</span>
+                  <span className="text-4xl font-bold text-brand-teal">1 200</span>
                   <span className="text-brand-slate">Kč</span>
                 </div>
                 <ul className="space-y-2 text-sm text-brand-slate">
@@ -213,7 +356,7 @@ export default function ServicesPage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    Vše ze základního screeningu
+                    Dotazník
                   </li>
                   <li className="flex items-start gap-2">
                     <svg
@@ -227,7 +370,7 @@ export default function ServicesPage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    Ergometrické zátěžové vyšetření
+                    Klidové EKG
                   </li>
                   <li className="flex items-start gap-2">
                     <svg
@@ -241,7 +384,7 @@ export default function ServicesPage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    Posouzení reakce srdce na zátěž
+                    Echokardiografie
                   </li>
                   <li className="flex items-start gap-2">
                     <svg
@@ -255,7 +398,96 @@ export default function ServicesPage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    Detailní doporučení pro trénink
+                    Písemný záznam
+                  </li>
+                </ul>
+              </div>
+
+              {/* Complete - Recommended */}
+              <div className="rounded-3xl border-2 border-brand-teal bg-gradient-to-br from-brand-teal/5 to-brand-aqua/5 p-8 shadow-xl relative">
+                <div className="absolute -top-3 right-8">
+                  <span className="inline-block rounded-full bg-brand-teal px-4 py-1 text-xs font-semibold text-white">
+                    Doporučeno
+                  </span>
+                </div>
+                <h3 className="text-xl font-semibold text-brand-navy mb-2">Kompletní vyšetření</h3>
+                <p className="text-sm text-brand-slate mb-6">
+                  Dotazník + ECHO + EKG + Ergometrie
+                </p>
+                <div className="flex items-baseline gap-2 mb-6">
+                  <span className="text-4xl font-bold text-brand-teal">2 000</span>
+                  <span className="text-brand-slate">Kč</span>
+                </div>
+                <ul className="space-y-2 text-sm text-brand-slate">
+                  <li className="flex items-start gap-2">
+                    <svg
+                      className="w-5 h-5 text-brand-teal flex-shrink-0"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fillRule="evenodd"
+                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                        clipRule="evenodd"
+                      />
+                    </svg>
+                    Dotazník
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <svg
+                      className="w-5 h-5 text-brand-teal flex-shrink-0"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fillRule="evenodd"
+                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                        clipRule="evenodd"
+                      />
+                    </svg>
+                    Klidové EKG
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <svg
+                      className="w-5 h-5 text-brand-teal flex-shrink-0"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fillRule="evenodd"
+                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                        clipRule="evenodd"
+                      />
+                    </svg>
+                    Echokardiografie
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <svg
+                      className="w-5 h-5 text-brand-teal flex-shrink-0"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fillRule="evenodd"
+                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                        clipRule="evenodd"
+                      />
+                    </svg>
+                    Ergometrické vyšetření
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <svg
+                      className="w-5 h-5 text-brand-teal flex-shrink-0"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fillRule="evenodd"
+                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                        clipRule="evenodd"
+                      />
+                    </svg>
+                    Kompletní záznam
                   </li>
                 </ul>
               </div>

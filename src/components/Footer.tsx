@@ -37,6 +37,7 @@ export default function Footer() {
                 <p>Nádražní 1317/5, 250 01 Brandýs nad Labem</p>
                 <div>
                   <p className="text-white font-medium">Koordinátor</p>
+                  <p className="text-gray-300 text-sm">Karolína Mrzenová</p>
                   <a className="hover:text-brand-teal transition" href="tel:+420702195166">
                     +420 702 195 166
                   </a>
