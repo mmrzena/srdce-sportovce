@@ -35,10 +35,15 @@ export const metadata: Metadata = {
   creator: 'MEDICUS SERVICES s.r.o.',
   publisher: 'MEDICUS SERVICES s.r.o.',
   icons: {
-    icon: '/favicon.png',
+    icon: [
+      { url: '/favicon.png', sizes: '96x96', type: 'image/png' },
+    ],
     shortcut: '/favicon.png',
-    apple: '/favicon.png',
+    apple: [
+      { url: '/favicon.png', sizes: '96x96', type: 'image/png' },
+    ],
   },
+  manifest: '/manifest.json',
   alternates: {
     canonical: '/',
   },
@@ -53,8 +58,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: '/favicon.png',
-        width: 512,
-        height: 512,
+        width: 96,
+        height: 96,
         alt: 'Srdce sportovce',
       },
     ],
@@ -83,8 +88,36 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
+  const organizationSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'MedicalBusiness',
+    name: 'Srdce sportovce',
+    description:
+      'Preventivní kardiologické vyšetření pro sportovce všech věkových kategorií a disciplín',
+    url: 'https://srdcesportovce.cz',
+    logo: 'https://srdcesportovce.cz/favicon.png',
+    image: 'https://srdcesportovce.cz/favicon.png',
+    telephone: '+420 326 901 111',
+    email: 'info@medicus-services.cz',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'Pražská 1316',
+      addressLocality: 'Brandýs nad Labem',
+      postalCode: '250 01',
+      addressCountry: 'CZ',
+    },
+    priceRange: '$$',
+    medicalSpecialty: 'Cardiology',
+  }
+
   return (
     <html lang="cs">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
+      </head>
       <body className={`${inter.variable} antialiased`}>
         <QueryProvider>
           <Navigation />
